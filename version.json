@@ -1,0 +1,17 @@
+{
+  "versionCode": 109,
+  "versionName": "0.109.0",
+  "apk": "https://github.com/DanyCelMar/oki-doki-reader-descargas/raw/111afa15ab4ade13885a84d9af8db2a0ca4b0d98/OkiDokiReader.apk",
+  "cambios": [
+    "La Biblioteca se puede ver como un librero que se acomoda a gusto, con una caja de más de cien adornos",
+    "Portadas propias para los libros, con treinta y tres diseños y ocho colores",
+    "Los PDF con texto se subrayan, se comentan y se escuchan, igual que los ePub",
+    "Las reseñas se comparten como ficha, y Estadísticas tiene un ranking personal de libros con estrellas",
+    "Tu año en libros suma datos nuevos y una ficha animada con los autores y géneros más leídos",
+    "Oki tiene cuerpo completo, expresiones y frases nuevas, un widget propio y tres modos: Sobrio, Ligero y Divertido",
+    "Al girar el teléfono gira solo el lector, con las herramientas en una columna a la derecha",
+    "Si un libro se queda abierto un buen rato, aparece «¿Sigues ahí?» y el tiempo de lectura se pausa",
+    "Los iconos de la barra inferior estrenan animaciones",
+    "Ajustes en la respuesta táctil y en cómo se ven algunos clics"
+  ]
+}
